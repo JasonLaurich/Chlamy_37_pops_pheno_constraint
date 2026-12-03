@@ -758,7 +758,7 @@ p.lp <- ggplot(df.filt, aes(z.x, z.y)) +
   annotate(
     "text",
     x = 0 + 0.65 * (295 - 0),
-    y = 0 + 0.95 * (3 - 0),
+    y = 0 + 0.75 * (3 - 0),
     label = "PF\nr = 0.178",
     hjust = 0, vjust = 1, size = 3, fontface = "bold"
   ) +
@@ -899,7 +899,7 @@ p.lt <- ggplot(df.filt, aes(z.x, z.y)) +
   annotate(
     "text",
     x = 5 + 0.65 * (32 - 5),
-    y = 0 + 0.95 * (2.1 - 0),
+    y = 0 + 0.75 * (2.1 - 0),
     label = "PF\nr = 0.150",
     hjust = 0, vjust = 1, size = 3, fontface = "bold"
   ) +
@@ -1721,8 +1721,8 @@ p.t <- ggplot(df.filt, aes(z.x, z.y)) +
   
   annotate(
     "text",
-    x = 0 + 0.65 * (4 - 0),
-    y = 4 + 0.95 * (33 - 4),
+    x = 0 + 0.70 * (4 - 0),
+    y = 4 + 0.80 * (33 - 4),
     label = "PF\nr = 0.223*",
     hjust = 0, vjust = 1, size = 3, fontface = "bold"
   ) +
@@ -1841,7 +1841,7 @@ meta_cross_PF <- plot_grid(p.l3, p.ln3, p.lp3, p.lt3,
                            NULL, NULL, NULL, p.t3,
                            ncol = 4, align = "hv", axis = "tblr")
 
-ggsave("figures-main/04_fig_4_synthesis_comps.pdf", meta_cross_PF, width = 11.5, height = 11.5)
+ggsave("figures-main/04_fig_4.1_synthesis_comps.pdf", meta_cross_PF, width = 11.5, height = 11.5)
 
 # Supplemental figure 8 — with Laurich 2026 data
 

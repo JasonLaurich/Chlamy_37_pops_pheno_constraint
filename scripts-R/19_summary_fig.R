@@ -268,7 +268,7 @@ p.A <- ggplot(df.arc2) +
     title = "A"
   ) +
   
-  annotate("text", x = -1.4, y = 3.3, label = "Trade-off", size = 3, fontface = "bold") +
+  annotate("text", x = -1.4, y = 3.3, label = "Classical trade-off", size = 3, fontface = "bold") +
   
   annotate("text", x = 0.75, y = 3.2, label = "Pareto \nconstraint", size = 3, fontface = "bold") +
   
